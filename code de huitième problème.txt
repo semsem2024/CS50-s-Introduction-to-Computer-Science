@@ -1,0 +1,28 @@
+code de huitième problème :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivia</title>
+    <script>
+        function checkAnswer(button, correct) {
+            if (correct) {
+                button.style.backgroundColor = "green";
+                document.getElementById("feedback").innerText = "Correct!";
+            } else {
+                button.style.backgroundColor = "red";
+                document.getElementById("feedback").innerText = "Incorrect!";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Trivia Question</h1>
+    <p>What is the capital of France?</p>
+    <button onclick="checkAnswer(this, false)">Berlin</button>
+    <button onclick="checkAnswer(this, true)">Paris</button>
+    <button onclick="checkAnswer(this, false)">Rome</button>
+    <p id="feedback"></p>
+</body>
+</html>

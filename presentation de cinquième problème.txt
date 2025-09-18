@@ -1,0 +1,36 @@
+presentation de cinquième problème :
+
+Problem it solves: Simulates how blood types are inherited across generations.
+How it solves it: Recursively builds a family tree, randomly assigns alleles, and prints blood type inheritance down generations. ✅
+
+#include <cs50.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+typedef struct person
+{
+    struct person *parents[2];
+    char alleles[2];
+}
+person;
+
+const int GENERATIONS = 3;
+const int INDENT_LENGTH = 4;
+
+person *create_family(int generations);
+void print_family(person *p, int generation);
+void free_family(person *p);
+
+char random_allele();
+
+int main(void)
+{
+    srand(time(0));
+
+    person *p = create_family(GENERATIONS);
+
+    print_family(p, 0);
+
+    free_family(p);
+}

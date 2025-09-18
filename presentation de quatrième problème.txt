@@ -1,0 +1,25 @@
+presentation de quatrième problème :
+
+Problème résolu : Ce code sert à changer le volume d'un fichier audio au format .wav.
+
+Comment il le résout : Il copie l'en-tête du fichier, multiplie chaque échantillon audio par un facteur pour augmenter ou baisser le son, puis enregistre le résultat dans un nouveau fichier.
+
+
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[])
+{
+    if (argc != 4)
+    {
+        printf("Usage: ./volume input.wav output.wav factor\n");
+        return 1;
+    }
+
+    FILE *input = fopen(argv[1], "r");
+    if (input == NULL)
+    {
+        printf("Could not open file.\n");
+        return 1;
+    }

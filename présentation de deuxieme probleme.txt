@@ -1,0 +1,31 @@
+
+
+
+présentation de deuxième problème :
+
+Problème résolu : Ce code est fait pour comparer les scores de deux mots au Scrabble et décider quel joueur gagne.
+
+Comment il le résout : Il donne des points à chaque lettre, additionne les scores des deux mots, et affiche qui a gagné ou s'il y a égalité.
+
+#include <cs50.h>
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int points[] = {1,3,3,2,1,4,2,4,1,8,5,1,3,1,1,3,10,1,1,1,1,4,4,8,4,10};
+
+int score(string word)
+{
+    int total = 0;
+    for (int i = 0; i < strlen(word); i++)
+    {
+        if (isalpha(word[i]))
+        {
+            int letter = toupper(word[i]) - 'A';
+            total += points[letter];
+        }
+    }
+    return total;
+}
+
+int main(void)

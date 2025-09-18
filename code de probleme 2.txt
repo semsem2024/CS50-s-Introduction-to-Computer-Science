@@ -1,0 +1,38 @@
+code de deuxième problème :
+
+#include <cs50.h>
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int points[] = {1,3,3,2,1,4,2,4,1,8,5,1,3,1,1,3,10,1,1,1,1,4,4,8,4,10};
+
+int score(string word)
+{
+    int total = 0;
+    for (int i = 0; i < strlen(word); i++)
+    {
+        if (isalpha(word[i]))
+        {
+            int letter = toupper(word[i]) - 'A';
+            total += points[letter];
+        }
+    }
+    return total;
+}
+
+int main(void)
+{
+    string w1 = get_string("Player 1: ");
+    string w2 = get_string("Player 2: ");
+
+    int s1 = score(w1);
+    int s2 = score(w2);
+
+    if (s1 > s2)
+        printf("Player 1 wins!\n");
+    else if (s2 > s1)
+        printf("Player 2 wins!\n");
+    else
+        printf("Tie!\n");
+}

@@ -1,0 +1,15 @@
+presentation pour le problème 0 :
+
+Problem it solves: First program in C, making sure your environment works.
+
+How it solves it: It prints “hello, world” to the screen using printf.
+
+
+code :
+#include <stdio.h>
+
+int main(void)
+{
+    printf("hello, world\n");
+}
+

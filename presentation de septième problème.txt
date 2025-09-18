@@ -1,0 +1,11 @@
+presentation de septième problème :
+
+**Problème résolu :** Ce code sert à récupérer la liste de tous les titres de chansons présents dans une base de données.
+
+**Comment il le résout :** Il utilise une simple requête `SELECT` pour récupérer uniquement la colonne des noms depuis la table des chansons.
+
+code :
+
+-- List the titles of all songs in the database
+SELECT name
+FROM songs;

@@ -1,0 +1,13 @@
+présentation de sixième problème :
+
+Problème résolu : Ce code sert à afficher le résultat classique du tout premier programme que l'on fait en Python.
+
+Comment il le résout : Il définit une fonction principale qui utilise la commande print pour afficher le message "hello, world".
+
+code :
+
+def main():
+    print("hello, world")
+
+if __name__ == "__main__":
+    main()

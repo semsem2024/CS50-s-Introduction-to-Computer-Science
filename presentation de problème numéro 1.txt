@@ -1,0 +1,14 @@
+presentation de problème numéro 1
+
+Problème résolu : Le code permet de confirmer que l'environnement de développement C est bien configuré en tant que tout premier programme.
+
+Solution : Pour cela, il utilise la fonction standard printf pour afficher "hello, world" à l'écran.
+
+code .
+#include <stdio.h>
+
+int main(void)
+{
+    printf("hello, world\n");
+}
+

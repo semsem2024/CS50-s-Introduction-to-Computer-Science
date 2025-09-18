@@ -1,0 +1,20 @@
+ presentation de huitième problème :
+
+**Problème résolu :** Ce code sert à créer un petit jeu de questions-réponses pour une page web.
+
+**Comment il le résout :** Il utilise le HTML pour la structure du jeu et le JavaScript pour vérifier les réponses des joueurs et leur donner un retour instantané.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivia</title>
+    <script>
+        function checkAnswer(button, correct) {
+            if (correct) {
+                button.style.backgroundColor = "green";
+                document.getElementById("feedback").innerText = "Correct!";
+            } else {
+                button.style.backgroundColor = "red";
+                document.getElementById("feedback").innerText = "Incorrect!";
+            }

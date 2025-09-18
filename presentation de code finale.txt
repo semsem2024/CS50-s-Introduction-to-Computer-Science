@@ -1,0 +1,5 @@
+presentation de code finale :
+
+Voici une introduction qui présente le problème résolu et le code fourni :
+
+Ce code présente une application web simple de **gestionnaire de tâches** (To-Do List) développée avec le micro-framework Flask en Python. Le problème adressé est la nécessité de créer un outil minimaliste permettant d'ajouter et de supprimer facilement des tâches sans interface complexe. L'application utilise une architecture serveur basique avec une liste en mémoire pour stocker les tâches, offrant ainsi une solution légère et fonctionnelle pour la gestion quotidienne de priorités. Le front-end en HTML simple permet une interaction intuitive : ajout via un formulaire et suppression par un clic sur une icône en regard de chaque tâche. Cette implémentation démontre les concepts fondamentaux du développement web avec Flask, incluant le routage, le traitement de formulaires et le rendu de templates.
